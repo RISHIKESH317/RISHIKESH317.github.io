@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishikesh S | Embedded Systems &amp; Firmware Portfolio</title>
+  <meta name="description" content="Portfolio of Rishikesh S, a third-year Electronics and Communication Engineering student focused on embedded systems, hardware development, bare-metal firmware, and RISC-V platforms.">
+  <meta name="theme-color" content="#0f1216">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="bg-circuit-canvas" class="bg-circuit-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-spotlight" class="cursor-spotlight" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Rishikesh S</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#activities">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-intro">
+            <p class="eyebrow">B.E. Electronics &amp; Communication Engineering &middot; 2024&ndash;2028</p>
+            <h1 class="hero-title">Rishikesh S</h1>
+            <p class="hero-role">
+              Third-year ECE student focused on embedded systems, bare-metal firmware in Embedded C, hardware integration, and RISC-V development platforms.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">Projects</a>
+              <a class="btn btn-secondary" id="hero-resume-btn" href="assets/Rishikesh_S_Resume.pdf" download="Rishikesh_S_Resume.pdf">
+                Download Resume (PDF)
+              </a>
+              <a class="btn btn-ghost" id="hero-github-btn" href="https://github.com/RISHIKESH317" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <canvas id="hero-chip-canvas" class="hero-chip-canvas"></canvas>
+          </div>
+        </div>
+
+        <dl class="spec-strip" data-reveal>
+          <div class="spec-strip-item">
+            <dt>Primary Focus</dt>
+            <dd>Bare-Metal Firmware &amp; Hardware Integration</dd>
+          </div>
+          <div class="spec-strip-item">
+            <dt>Target Architectures</dt>
+            <dd>AVR, ARM Cortex-M (STM32, RP2350), ESP32-S3, VEGA RISC-V</dd>
+          </div>
+          <div class="spec-strip-item">
+            <dt>Active Collaboration</dt>
+            <dd>VEGA RISC-V Learning &amp; Development Platform (C-DAC)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">01</span>
+          <h2>About</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-prose">
+            <p>
+              I am a third-year B.E. Electronics and Communication Engineering student at Bannari Amman Institute of Technology (CGPA 8.03), preparing for core roles in embedded systems, firmware engineering, and hardware development.
+            </p>
+            <p>
+              My hands-on work focuses on writing register-level drivers in Embedded C without relying on high-level abstractions&mdash;covering GPIO, hardware timers, interrupts, ADC acquisition, and bit-banged UART, SPI, and I&#178;C verified on oscilloscopes and logic analyzers.
+            </p>
+            <p>
+              Alongside my work in the Students Special Group Embedded Technology Lab (April 2025 &ndash; Present), I am actively collaborating with C-DAC on the VEGA RISC-V Learning and Development Platform, working on custom carrier PCB integration, multi-frequency clocking, and ESP32-S3 OTA programming while expanding my skills in Zephyr RTOS and Embedded Linux.
+            </p>
+          </div>
+
+          <aside class="profile-summary" aria-label="Technical profile summary">
+            <dl class="summary-list">
+              <div class="summary-row">
+                <dt>Ongoing Project</dt>
+                <dd>VEGA RISC-V Learning and Development Platform | C-DAC (Ongoing)</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Lab Membership</dt>
+                <dd>Students Special Group Embedded Technology Lab (Apr 2025 &ndash; Present)</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Currently Learning</dt>
+                <dd>Zephyr RTOS, Embedded Linux</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">02</span>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <dl class="skills-matrix">
+          <div class="skill-row">
+            <dt>Microcontrollers</dt>
+            <dd>
+              <ul class="token-list">
+                <li>ATmega2560</li>
+                <li>STM32F401RE</li>
+                <li>ESP32-S3</li>
+                <li>VEGA ARIES V2 / V3 (RISC-V)</li>
+                <li>Raspberry Pi Pico 2 (RP2350)</li>
+                <li>AVR</li>
+                <li>ARM Cortex-M</li>
+              </ul>
+            </dd>
+          </div>
+
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd>
+              <ul class="token-list">
+                <li>C</li>
+                <li>Embedded C</li>
+              </ul>
+            </dd>
+          </div>
+
+          <div class="skill-row">
+            <dt>Protocols</dt>
+            <dd>
+              <ul class="token-list">
+                <li>UART</li>
+                <li>SPI</li>
+                <li>I&#178;C</li>
+                <li>XMODEM-CRC</li>
+              </ul>
+            </dd>
+          </div>
+
+          <div class="skill-row">
+            <dt>Tools</dt>
+            <dd>
+              <ul class="token-list">
+                <li>STM32CubeIDE</li>
+                <li>Microchip Studio</li>
+                <li>Arduino IDE</li>
+                <li>VS Code</li>
+                <li>Oscilloscope</li>
+                <li>Logic Analyzer</li>
+                <li>Proteus</li>
+                <li>Wokwi</li>
+                <li>Tinkercad</li>
+                <li>Altium Designer</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">03</span>
+          <h2>Projects</h2>
+        </div>
+
+        <!-- 1. Completed Projects FIRST -->
+        <div class="sub-section-head">
+          <h3>Completed Projects &amp; Firmware Repositories</h3>
+          <div class="filter-bar" role="group" aria-label="Filter completed projects by focus">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="firmware" aria-pressed="false">Bare-Metal Drivers</button>
+            <button type="button" class="filter-btn" data-filter="hardware-iot" aria-pressed="false">Firmware &amp; Hardware</button>
+            <button type="button" class="filter-btn" data-filter="robotics" aria-pressed="false">Robotics</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Rendered from window.PROJECTS in js/projects.js -->
+        </div>
+
+        <!-- 2. Ongoing Collaboration AFTER Completed Projects -->
+        <div id="ongoing-collaboration" class="ongoing-section" data-reveal>
+          <div class="ongoing-section-head">
+            <h3>Ongoing Collaboration</h3>
+          </div>
+
+          <article id="ongoing-project" class="ongoing-panel" aria-label="Ongoing collaboration project">
+            <!-- Populated from window.ONGOING_PROJECT in js/projects.js with static fallback -->
+            <div class="ongoing-overview">
+              <div class="ongoing-badges">
+                <span class="status-pill">Status: Ongoing</span>
+                <span class="collab-note">Active collaboration with C-DAC</span>
+              </div>
+              <h4 class="ongoing-title">VEGA RISC-V Learning and Development Platform | C-DAC (Ongoing)</h4>
+              <p class="ongoing-summary">
+                Working on the development of a unified learning and development platform for VEGA RISC-V microcontrollers in collaboration with C-DAC. This is an active, ongoing development effort involving regular technical discussions and meetings with the C-DAC team to review progress, clarify technical requirements, and coordinate hardware-firmware integration.
+              </p>
+            </div>
+
+            <div class="ongoing-contributions">
+              <h5>Key Contributions</h5>
+              <ul>
+                <li>Developing a custom modular trainer kit with the VEGA SoC integrated directly onto a custom carrier PCB, rather than using the complete VEGA development board.</li>
+                <li>Integrating GPIO peripherals and communication protocols such as UART, SPI and I&#178;C for practical hardware experimentation.</li>
+                <li>Working on multi-frequency clock support with 100 MHz, 50 MHz and 25 MHz operating configurations.</li>
+                <li>Developing server-based OTA firmware programming using ESP32-S3 for wireless firmware transfer to VEGA SoCs.</li>
+                <li>Integrating hardware with a web-based IDE for firmware development, compilation, binary generation and programming.</li>
+                <li>Working on hardware and firmware integration to build a unified learning and development environment for VEGA RISC-V platforms.</li>
+                <li>Maintaining regular technical discussions and meetings with the C-DAC team to review progress, discuss technical requirements and coordinate ongoing development.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE, ACHIEVEMENTS & CERTIFICATIONS -->
+    <section id="activities" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">04</span>
+          <h2>Experience, Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="activities-layout">
+          <div class="activity-column">
+            <h3>Lab Experience &amp; Awards</h3>
+            <ul class="ruled-list">
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>Member &ndash; Students Special Group Embedded Technology Lab</strong>
+                  <span class="ruled-meta">April 2025 &ndash; Present</span>
+                </div>
+                <p>
+                  Contributing to embedded systems projects and peer learning initiatives, working on STM32 (ARM Cortex-M) and AVR-based hardware-software integration.
+                </p>
+              </li>
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>Maze Solver Winner</strong>
+                  <span class="ruled-meta">YUGAM 2026</span>
+                </div>
+                <p>First place in autonomous maze-solving robotics competition.</p>
+              </li>
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>3rd Prize</strong>
+                  <span class="ruled-meta">EMBRIX'26 VEGATHON</span>
+                </div>
+                <p>Third place for VEGA RISC-V embedded platform development.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="activity-column">
+            <h3>Certifications &amp; Workshops</h3>
+            <ul class="ruled-list">
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>C Programming Course</strong>
+                  <span class="ruled-meta">Etalvis Learning</span>
+                </div>
+              </li>
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>Electronics Foundation Course</strong>
+                  <span class="ruled-meta">Etalvis Learning</span>
+                </div>
+              </li>
+              <li class="ruled-item">
+                <div class="ruled-head">
+                  <strong>Microcontrollers Basics Workshop</strong>
+                  <span class="ruled-meta">E-GROOTS</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION -->
+    <section id="education" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">05</span>
+          <h2>Education</h2>
+        </div>
+
+        <div class="education-table">
+          <article class="edu-row">
+            <div class="edu-primary">
+              <h3>Bannari Amman Institute of Technology</h3>
+              <p class="edu-degree">B.E. in Electronics and Communication Engineering</p>
+              <p class="edu-detail">CGPA: 8.03</p>
+            </div>
+            <div class="edu-aside">
+              <span>2024 &ndash; 2028</span>
+              <span>Sathyamangalam, Tamil Nadu</span>
+            </div>
+          </article>
+
+          <article class="edu-row">
+            <div class="edu-primary">
+              <h3>Sri Vijay Vidyalaya Matric Higher Secondary School</h3>
+              <p class="edu-degree">Higher Secondary (12th Grade) &ndash; Bio-Mathematics: 89.50%</p>
+              <p class="edu-detail">Secondary School (10th Grade): 95.8%</p>
+            </div>
+            <div class="edu-aside">
+              <span>2021 &ndash; 2024</span>
+              <span>Tirupathur, Tamil Nadu</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="section" data-reveal>
+      <div class="container">
+        <div class="section-label">
+          <span class="section-num">06</span>
+          <h2>Contact</h2>
+        </div>
+
+        <p class="contact-intro">
+          Available for embedded systems, firmware engineering, and RISC-V / hardware integration internships and placement opportunities.
+        </p>
+
+        <div id="contact-links" class="contact-strip">
+          <!-- Rendered from window.SITE_CONFIG in js/projects.js with HTML fallback -->
+          <a class="contact-item" href="tel:+916383920345">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 6383920345</span>
+          </a>
+          <a class="contact-item" href="mailto:rishikeshrsq@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">rishikeshrsq@gmail.com</span>
+          </a>
+          <a class="contact-item" href="https://www.linkedin.com/in/rishikesh-s-a0215a365/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/rishikesh-s-a0215a365</span>
+          </a>
+          <a class="contact-item" href="https://github.com/RISHIKESH317" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/RISHIKESH317</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Rishikesh S &middot; Embedded Systems &amp; Firmware Portfolio</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/effects.js"></script>
+</body>
+</html>
